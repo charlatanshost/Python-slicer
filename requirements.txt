@@ -1,0 +1,30 @@
+# Advanced 5-Axis Python Slicer - Dependencies
+# Install with: pip install -r requirements.txt
+
+# Core dependencies
+numpy>=1.21.0
+trimesh>=3.20.0
+PyQt6>=6.5.0
+pyvista>=0.42.0
+shapely>=2.0.0
+
+# GUI and visualization
+pyvistaqt>=0.9.0
+scipy>=1.9.0
+matplotlib>=3.6.0
+
+# Optional performance enhancements
+numba>=0.58.0  # For JIT compilation (optional but recommended)
+
+# Development and testing (optional)
+pytest>=7.0.0
+black>=22.0.0
+flake8>=5.0.0
+
+# Additional mesh processing
+meshio>=5.3.0
+pymeshlab>=2022.2.0  # For advanced mesh repair (optional)
+
+# Documentation generation (optional)
+sphinx>=5.0.0
+sphinx-rtd-theme>=1.0.0
